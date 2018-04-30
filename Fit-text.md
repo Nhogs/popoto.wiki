@@ -1,0 +1,1 @@
+![Fit text](img/fit-text.gif)
