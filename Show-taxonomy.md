@@ -1,0 +1,1 @@
+![Show taxonomy](img/show-taxonomy.gif)
