@@ -1,0 +1,1 @@
+![Recenter graph](img/recenter-graph.gif)
