@@ -1,3 +1,7 @@
+<a>
+  <img src="img/tool-bar/button/show-taxonomy-button.png"/>
+</a>
+
 Show taxonomy is an option to show or hide taxonomy panel from the HTML page. 
 
 <p align="center">
