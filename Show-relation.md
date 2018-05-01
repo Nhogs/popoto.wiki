@@ -1,3 +1,7 @@
+<p> 
+  <img src ="img/tool-bar/button/show-relation-button.png" />
+</p>
+
 Show relation is an option to show or hide relation from the node. 
 
 <p align="center">
