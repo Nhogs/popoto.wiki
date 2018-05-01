@@ -1,3 +1,7 @@
+<a>
+  <img src="img/tool-bar/button/save-button.png"/>
+</a>
+
 Save is an option to save the current state of the graph.
 
 <p align="center">
