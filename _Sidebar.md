@@ -1,1 +1,1 @@
-* [Tool bar](Tool-bar.md)
+* [Tool bar](Tool-bar)
