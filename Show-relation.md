@@ -1,4 +1,4 @@
-<a> 
+<a align="center"> 
   <img src ="img/tool-bar/button/show-relation-button.png"/>
 </a>
 
