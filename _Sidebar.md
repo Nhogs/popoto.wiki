@@ -1,4 +1,4 @@
-# [Getting Started]
+# [Getting started](Getting -started)
 # [Tool bar](Tool-bar)
 * [Fit text](Fit-text)
 * [Full screen](Full-screen)
@@ -13,10 +13,10 @@
   * [Select value](Select-value)
   * [Remove selection](Remove-selection)
   * [Add relation](Add-relation)
-  * [Reset graph](Reset-graph)
-  * [Save](Save)
-  * [Show relation](Show-relation)
-  * [Show taxonomy](Show-taxonomy)
+  * [Delete relation](Delete-relation)
+  * [And](and)
+  * [Not](not)
+  * [Next value](Next-value)
 * [Configuration](Graph-configuration)
 
 # [Taxonomy](taxonomy)
@@ -26,3 +26,4 @@
 # [Result](Result)
 # [Configuration](Configuration)
 # [CSS](CSS)
+# [Examples]
