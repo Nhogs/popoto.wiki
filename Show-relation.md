@@ -6,12 +6,12 @@ Show relation is an option to show or hide relation from the node.
 
 The option is available in the toolbar by default
 
-To remove the option of the toolbar add:
+To remove the option of the toolbar add :
 ```js
  popoto.tools.TOGGLE_VIEW_RELATION = false;
 ```
 
-To hide the relation by default add:
+To hide the relation by default add :
 ```js
  popoto.graph.DISABLE_RELATION = false;
 ```
