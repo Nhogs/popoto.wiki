@@ -1,3 +1,10 @@
 # [Tool bar](Tool-bar)
 * [Fit text](Fit-text)
+* [Full screen](Full-screen)
+* [Recenter graph](Recenter-graph)
+* [Reset graph](Reset-graph)
+* [Save](Save)
+* [Show relation](Show-relation)
+* [Show taxonomy](Show-taxonomy)
+
 # [Graph action](Graph-action)
