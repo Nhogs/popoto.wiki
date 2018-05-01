@@ -7,7 +7,7 @@ Tool bar is a list of button into the top of the graph container
 Click the image to have more information about the option.
 
 ## Show relation
-<p href="Show-relation.md"> 
+<p href="https://github.com/Nhogs/popoto/wiki/Show-relation"> 
   <img src ="img/tool-bar/button/show-relation-button.png" />
 </p>
 
