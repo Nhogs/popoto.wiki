@@ -1,7 +1,7 @@
 Show relation is an option to show or hide relation from the node. 
 
 <p align="center">
-  <img src ="img/tool-bar/show-relation.gif" />
+  <img src ="img/tool-bar/gif/show-relation.gif" />
 </p>
 
 The option is available in the toolbar by default

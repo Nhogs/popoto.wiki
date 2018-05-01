@@ -1,7 +1,7 @@
 Show taxonomy is an option to show or hide taxonomy panel from the HTML page. 
 
 <p align="center">
-  <img src ="img/tool-bar/show-taxonomy.gif" />
+  <img src ="img/tool-bar/gif/show-taxonomy.gif" />
 </p>
 
 To add the option in the toolbar add :

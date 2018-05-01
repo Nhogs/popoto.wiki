@@ -1,7 +1,7 @@
 Reset graph is an option to reset the popoto graph in his initial state 
 
 <p align="center">
-  <img src ="img/tool-bar/reset-graph.gif" />
+  <img src ="img/tool-bar/gif/reset-graph.gif" />
 </p>
 
 The option is available in the toolbar by default

@@ -1,7 +1,7 @@
 Recenter graph is an option to center the popoto graph in the center of the screen
 
 <p align="center">
-  <img src ="img/tool-bar/recenter-graph.gif" />
+  <img src ="img/tool-bar/gif/recenter-graph.gif" />
 </p>
 
 The option is available in the toolbar by default

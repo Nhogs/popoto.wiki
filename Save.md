@@ -1,7 +1,7 @@
 Save is an option to save the current state of the graph.
 
 <p align="center">
-  <img src ="img/tool-bar/save.gif" />
+  <img src ="img/tool-bar/gif/save.gif" />
 </p>
 
 To add the option in the toolbar add
