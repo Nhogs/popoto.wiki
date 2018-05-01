@@ -1,4 +1,5 @@
 Fit text is an option to wrap and fit the text inside a popoto node circle to avoid text cutting by node.
+
 <p align="center">
   <img src ="img/tool-bar/fit-text.gif" />
 </p>
