@@ -1,1 +1,1 @@
-![Fit text](img/reset-graph.gif)
+![Fit text](img/tool-bar/reset-graph.gif)

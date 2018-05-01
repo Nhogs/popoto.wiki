@@ -1,1 +1,1 @@
-![Show relation](img/show-relation.gif)
+![Show relation](img/tool-bar/show-relation.gif)

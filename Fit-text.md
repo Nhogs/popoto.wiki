@@ -1,1 +1,1 @@
-![Fit text](img/fit-text.gif)
+![Fit text](img/tool-bar/fit-text.gif)
