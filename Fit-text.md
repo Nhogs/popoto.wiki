@@ -1,6 +1,6 @@
 Fit text is an option to wrap and fit the text inside a popoto node circle to avoid text cutting by node.
 
-![Show relation](img/fit_text/show-relation.gif)
+![Show relation](img/fit-text/show-relation.gif)
 
 To add the option in the toolbar add
 ```js
