@@ -8,3 +8,17 @@
 * [Show taxonomy](Show-taxonomy)
 
 # [Graph action](Graph-action)
+* [Select value](Select-value)
+* [Remove selection](Remove-selection)
+* [Add relation](Add-relation)
+* [Reset graph](Reset-graph)
+* [Save](Save)
+* [Show relation](Show-relation)
+* [Show taxonomy](Show-taxonomy)
+
+# [Taxonomy](taxonomy)
+# [Query](Query)
+* [Query viewer](Query-viewer)
+* [Cypher viewer](Cypher-viewer)
+# [Result](Result)
+# [Configuration](Configuration)
