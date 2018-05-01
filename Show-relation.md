@@ -1,1 +1,17 @@
-![Show relation](img/tool-bar/show-relation.gif)
+Show relation is an option to show or hide relation from the node. 
+
+<p align="center">
+  <img src ="img/tool-bar/show-relation.gif" />
+</p>
+
+The option is available in the toolbar by default
+
+To remove the option of the toolbar add:
+```js
+ popoto.tools.TOGGLE_VIEW_RELATION = false;
+```
+
+To hide the relation by default add:
+```js
+ popoto.graph.DISABLE_RELATION = false;
+```
