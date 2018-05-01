@@ -1,1 +1,14 @@
-![Recenter graph](img/tool-bar/recenter-graph.gif)
+Recenter graph is an option to center the popoto graph in the center of the screen
+
+<p align="center">
+  <img src ="img/tool-bar/recenter-graph.gif" />
+</p>
+
+The option is available in tj toolbar by default
+
+To remove the option of the toolbar add
+```js
+popoto.tools.CENTER_GRAPH = false;
+```
+
+
