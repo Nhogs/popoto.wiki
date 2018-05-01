@@ -7,36 +7,36 @@ Tool bar is a list of button into the top of the graph container
 Click the image to have more information about the option.
 
 ## Show relation
-<p href="https://github.com/Nhogs/popoto/wiki/Show-relation"> 
+<a href="Show-relation"> 
   <img src ="img/tool-bar/button/show-relation-button.png" />
-</p>
+</a>
 
 ## Reset graph
-<p href="Reset-graph.md">
+<a href="Reset-graph.md">
   <img src ="img/tool-bar/button/reset-graph-button.png" />
-</p>
+</a>
 
 ## Show taxonomy
-<p href="Show-taxonomy.md">
+<a href="Show-taxonomy.md">
   <img src ="img/tool-bar/button/show-taxonomy-button.png" />
-</p>
+</a>
 
 ## Recenter graph
-<p href="Recenter-graph.md">
+<a href="Recenter-graph.md">
   <img src ="img/tool-bar/button/recenter-graph-button.png" />
-</p>
+</a>
 
 ## Full screen
-<p href="Full-screen.md">
+<a href="Full-screen.md">
   <img src ="img/tool-bar/button/full-screen-button.png" />
-</p>
+</a>
 
 ## Save
-<p href="Save.md">
+<a href="Save.md">
   <img src ="img/tool-bar/button/save-button.png" />
-</p>
+</a>
 
 ## Fit text
-<p href="Fit-text.md">
+<a href="Fit-text.md">
   <img src ="img/tool-bar/button/fit-text-button.png" />
-</p>
+</a>
