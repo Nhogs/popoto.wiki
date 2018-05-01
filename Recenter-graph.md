@@ -4,7 +4,7 @@ Recenter graph is an option to center the popoto graph in the center of the scre
   <img src ="img/tool-bar/recenter-graph.gif" />
 </p>
 
-The option is available in tj toolbar by default
+The option is available in the toolbar by default
 
 To remove the option of the toolbar add
 ```js
