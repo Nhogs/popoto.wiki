@@ -1,3 +1,4 @@
+# [Getting Started]
 # [Tool bar](Tool-bar)
 * [Fit text](Fit-text)
 * [Full screen](Full-screen)
@@ -7,7 +8,8 @@
 * [Show relation](Show-relation)
 * [Show taxonomy](Show-taxonomy)
 
-# [Graph action](Graph-action)
+# [Graph](Graph)
+## [Basic action](Basic-action)
 * [Select value](Select-value)
 * [Remove selection](Remove-selection)
 * [Add relation](Add-relation)
