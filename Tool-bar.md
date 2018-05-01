@@ -12,31 +12,31 @@ Click the image to have more information about the option.
 </a>
 
 ## Reset graph
-<a href="Reset-graph.md">
+<a href="Reset-graph">
   <img src ="img/tool-bar/button/reset-graph-button.png" />
 </a>
 
 ## Show taxonomy
-<a href="Show-taxonomy.md">
+<a href="Show-taxonomy">
   <img src ="img/tool-bar/button/show-taxonomy-button.png" />
 </a>
 
 ## Recenter graph
-<a href="Recenter-graph.md">
+<a href="Recenter-graph">
   <img src ="img/tool-bar/button/recenter-graph-button.png" />
 </a>
 
 ## Full screen
-<a href="Full-screen.md">
+<a href="Full-screen">
   <img src ="img/tool-bar/button/full-screen-button.png" />
 </a>
 
 ## Save
-<a href="Save.md">
+<a href="Save">
   <img src ="img/tool-bar/button/save-button.png" />
 </a>
 
 ## Fit text
-<a href="Fit-text.md">
+<a href="Fit-text">
   <img src ="img/tool-bar/button/fit-text-button.png" />
 </a>
