@@ -9,10 +9,9 @@ To add the option in the toolbar add :
  popoto.tools.TOGGLE_TAXONOMY = true;
 ```
 
-To add the taxonomy panel in your page add the following div :
+To add the taxonomy panel add the following div in your ppt-container-graph :
 ```html
  <div id="popoto-taxonomy" class="ppt-taxo-nav">
-
  </div>
 ```
 
