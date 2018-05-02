@@ -1,1 +1,1 @@
-Welcome to the popoto wiki!
+**Popoto.js** is a JavaScript library designed to create interactive and customizable visual query builder for **Neo4j** databases built with **D3.js**.

@@ -1,4 +1,4 @@
-# [Getting started](Getting-started)
+# [Getting started](Home)
 # [Tool bar](Tool-bar)
 * [Fit text](Fit-text)
 * [Full screen](Full-screen)
@@ -26,4 +26,4 @@
 # [Result](Result)
 # [Configuration](Configuration)
 # [CSS](CSS)
-# [Examples]
+# [Examples](https://github.com/Nhogs/popoto-examples)
