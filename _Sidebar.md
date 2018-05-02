@@ -1,4 +1,4 @@
-# [Getting started](Getting-started)
+# [Getting started](Home)
 # [Tool bar](Tool-bar)
 * [Fit text](Fit-text)
 * [Full screen](Full-screen)
