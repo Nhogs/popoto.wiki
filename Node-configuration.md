@@ -24,7 +24,7 @@ Now we can add all the desired configuration for the Person Node
 
 All configuration are listed below:
 
-##  Label specific parameters
+#  Label specific parameters
 These attributes are specific to a node label and will be used for
 every node having this label.
 
@@ -206,3 +206,16 @@ Filters the query generated to retrieve the queries.
     return initialQuery;
 }
 ```
+
+#  Node specific parameters
+
+These attributes are specific to nodes (in graph or query viewer)
+for a given label.
+
+But they can be customized for nodes of the same label.
+
+The parameters are defined by a function that will be called with
+the node as parameter.
+
+In this function the node internal attributes can be used to
+customize the value to return.
