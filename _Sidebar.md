@@ -1,4 +1,4 @@
-[[[http://www.popotojs.com/logo.png|alt="Popoto Logo"|height=210px|width=210px]]](https://popotojs.com)
+[[[http://www.popotojs.com/logo.png|alt="Popoto Logo"]]](https://popotojs.com)
 # [Home](Home)
 # [Getting started](Home)
 # [Graph](Graph)
