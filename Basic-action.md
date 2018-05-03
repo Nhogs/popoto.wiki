@@ -1,4 +1,4 @@
-The list of all basic actions is listed here
+The list of all basic actions to create the query are listed here
 * [Select value](Select-value)
 * [Remove selection](Remove-selection)
 * [Add relation](Add-relation)
