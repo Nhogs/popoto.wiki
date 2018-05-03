@@ -1,6 +1,6 @@
 With Popoto you can customize the display of each specific link.
 
-The node providers defines all the functions and properties used to generate nodes on graph or viewers. This provider must contain an entry for each node labels and can be overridden to customize node rendering.
+The node providers defines all the functions and properties used to generate link on graph or viewers. This provider must contain an entry for each node labels and can be overridden to customize node rendering.
 
 ```js
  popoto.provider.link.Provider = {}
