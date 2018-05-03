@@ -24,5 +24,8 @@
 * [Cypher viewer](Cypher-viewer)
 # [Result](Result)
 # [Configuration](Configuration)
+* [Node](Configuration-node)
+* [Link](Configuration-link)
+* [Taxonomy](Configuration-taxonomy)
 # [CSS](CSS)
 # [Examples](https://github.com/Nhogs/popoto-examples)
