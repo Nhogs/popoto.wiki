@@ -4,4 +4,4 @@ To create query with the graph interface see all [Basic action](Basic-action)
 
 Many actions is comes with the graph in the [toolbar](Tool-bar) to perform actions, modifing the graph display or the query generated
 
-Lots of graph display personalization are available, all listeted [here](Graph-configuration)
+Lots of graph display personalization are available, all listed [here](Graph-configuration)
