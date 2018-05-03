@@ -8,11 +8,11 @@ The node providers defines all the functions and properties used to generate lin
 
 All links configuration are listed below:
 
-* [getCSSClass](#get-css-class)
-* [getColor](#get-color)
-* [getDistance](#get-distance)
-* [getSemanticValue](#get-semantic-value)
 * [getTextValue](#get-text-value)
+* [getDistance](#get-distance)
+* [getColor](#get-color)
+* [getCSSClass](#get-css-class)
+* [getSemanticValue](#get-semantic-value)
 
 ### Get text value
 
