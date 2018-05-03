@@ -1,4 +1,4 @@
-Lots of graph display configuration are available
+Graph display configuration are available here
 
 * [Node](Node-configuration)
 
