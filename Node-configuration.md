@@ -219,3 +219,323 @@ the node as parameter.
 
 In this function the node internal attributes can be used to
 customize the value to return.
+
+* [getDisplayType](#get-display-type)
+* [getSize](#get-size)
+* [getColor](#get-color)
+* [getCSSClass](#get-c-s-s-class)
+* [getIsGroup](#get-is-group)
+* [getIsTextDisplayed](#get-is-text-displayed)
+* [getTextValue](#get-text-value)
+* [getSemanticValue](#get-semantic-value)
+* [getImagePath](#get-image-path)
+* [getSVGPaths](#get-s-v-g-paths)
+* [getImageWidth](#get-image-width)
+* [getImageHeight](#get-image-height)
+* [filterNodeValueQuery](#filter-node-value-query)
+* [filterNodeCountQuery](#filter-node-count-query)
+* [filterNodeRelationQuery](#filter-node-relation-query)
+
+### Get display type
+
+Function returning the display type of a node.
+
+This type defines how the node will be drawn in the graph.
+
+The result must be one of the following values:
+
+provider.node.DisplayTypes.IMAGE
+In this case the node will be drawn as an image and "getImagePath"
+function is required to return the node image path.
+
+provider.node.DisplayTypes.SVG
+In this case the node will be drawn as SVG paths and "getSVGPaths"
+
+provider.node.DisplayTypes.TEXT
+In this case the node will be drawn as a simple circle.
+
+Default value is TEXT.
+
+```js
+"getDisplayType": function (node) {
+    return provider.node.DisplayTypes.TEXT;
+}
+```
+
+### Get size
+
+Function defining the size of the node in graph.
+
+The size define the radius of the circle defining the node.
+
+other elements (menu, counts...) will scale on this size.
+
+Default value is 50.
+
+
+```js
+"getSize": function (node) {
+    return 50;
+}
+```
+
+### Get color
+
+Return a color for the node.
+
+
+```js
+"getColor": function (node) {
+    if (node.type === graph.node.NodeTypes.VALUE) {
+        return provider.node.getColor(node.parent);
+    } else {
+        var parentLabel = "";
+        if (node.hasOwnProperty("parent")) {
+            parentLabel = node.parent.label
+        }
+
+        var incomingRelation = node.parentRel || "";
+        var colorId = parentLabel + incomingRelation + node.label;
+		
+        return provider.colorScale(colorId);
+    }
+}
+```
+
+### Get CSS class
+
+Generate a CSS class for the node depending on its type.
+
+```js
+"getCSSClass": function (node, element) {
+    var labelAsCSSName = node.label.replace(/[^0-9a-z\-_]/gi, '');
+
+    var cssClass = "ppt-node__" + element;
+
+    if (node.type === graph.node.NodeTypes.ROOT) {
+        cssClass = cssClass + "--root";
+    }
+    if (node.type === graph.node.NodeTypes.CHOOSE) {
+        cssClass = cssClass + "--choose";
+    }
+    if (node.type === graph.node.NodeTypes.GROUP) {
+        cssClass = cssClass + "--group";
+    }
+    if (node.type === graph.node.NodeTypes.VALUE) {
+        cssClass = cssClass + "--value";
+    }
+    if (node.value !== undefined && node.value.length > 0) {
+        cssClass = cssClass + "--value-selected";
+    }
+    if (node.count === 0) {
+        cssClass = cssClass + "--disabled";
+    }
+
+    return cssClass + " " + labelAsCSSName;
+}
+```
+
+### Get is group
+
+Function defining whether the node is a group node.
+In this case no count are displayed and no value can be selected on
+the node.
+Default value is false.
+
+```js
+"getIsGroup": function (node){
+    return false;
+}
+```
+
+### Get is text displayed
+
+Function defining whether the node text representation must be
+displayed on graph.
+If true the value returned for getTextValue on node will be displayed
+on graph.
+This text will be added in addition to the getDisplayType
+representation.
+It can be displayed on all type of node display, images, SVG or text.
+Default value is true
+@param node the node to display on graph.
+@returns {boolean} true if text must be displayed on graph for the
+node.
+
+```js
+"getIsTextDisplayed": function (node) {
+    return true;
+}
+```
+
+### Get text value
+
+Function used to return the text representation of a node.
+The default behavior is to return the label of the node
+or the value of constraint attribute of the node if it contains
+value.
+The returned value is truncated using
+graph.node.NODE_MAX_CHARS property.
+
+```js
+"getTextValue": function (node, maxLength) {
+    var text = "";
+    var displayAttr = provider.node.getDisplayAttribute(node.label);
+    if (node.type === graph.node.NodeTypes.VALUE) {
+        if (displayAttr === query.NEO4J_INTERNAL_ID) {
+            text = "" + node.internalID;
+        } else {
+            text = "" + node.attributes[displayAttr];
+        }
+    } else {
+        if (node.value !== undefined && node.value.length > 0) {
+            if (displayAttr === query.NEO4J_INTERNAL_ID) {
+                var separator = "";
+                node.value.forEach(function (value) {
+                    text += separator + value.internalID;
+                    separator = " or ";
+                });
+            } else {
+                var separator = "";
+                node.value.forEach(function (value) {
+                    text += separator + value.attributes[displayAttr];
+                    separator = " or ";
+                });
+            }
+        } else {
+            text = node.label;
+        }
+    }
+
+    return text;
+}
+```
+
+### Get semantic value
+
+Function used to return a descriptive text representation of a link.
+This representation should be more complete than getTextValue and can
+contain semantic data.
+This function is used for example to generate the label in the query
+viewer.
+The default behavior is to return the getTextValue not truncated.
+
+```js
+"getSemanticValue": function (node) {
+    var text = "";
+    var displayAttr = provider.node.getDisplayAttribute(node.label);
+    if (node.type === graph.node.NodeTypes.VALUE) {
+        if (displayAttr === query.NEO4J_INTERNAL_ID) {
+            text = "" + node.internalID;
+        } else {
+            text = "" + node.attributes[displayAttr];
+        }
+    } else {
+        if (node.value !== undefined && node.value.length > 0) {
+            if (displayAttr === query.NEO4J_INTERNAL_ID) {
+                var separator = "";
+                node.value.forEach(function (value) {
+                    text += separator + value.internalID;
+                    separator = " or ";
+                });
+            } else {
+                var separator = "";
+                node.value.forEach(function (value) {
+                    text += separator + value.attributes[displayAttr];
+                    separator = " or ";
+                });
+            }
+        } else {
+            text = node.label;
+        }
+    }
+    return text;
+}
+```
+
+### Get image path
+
+Function returning the image file path to use for a node.
+
+This function is only used for provider.node.DisplayTypes.IMAGE type nodes.
+
+```js
+"getImagePath": function (node) {
+    return "image/node/" + node.label.toLowerCase() + "/" + node.label.toLowerCase() + ".svg";
+}
+```
+
+### Get SVG paths
+
+Function returning a array of path objects to display in the node.
+
+
+```js
+"getSVGPaths": function (node) {
+    var size = provider.node.getSize(node);
+    return [
+        {
+            "d": "M 0, 0 m -" + size + ", 0 a " + size + "," + size + " 0 1,0 " + 2 * size + ",0 a " + size + "," + size + " 0 1,0 -" + 2 * size + ",0",
+            "fill": "transparent",
+            "stroke": provider.node.getColor(node),
+            "stroke-width": "2px"
+        }
+    ];
+}
+```
+
+### Get image width
+
+Function returning the image width of the node.
+This function is only used for provider.node.DisplayTypes.IMAGE
+type nodes.
+@param node
+@returns {number}
+
+```js
+"getImageWidth": function (node){
+    return provider.node.getSize(node) * 2;
+} 
+```
+
+### Get image height
+
+Function returning the image height of the node.
+
+This function is only used for provider.node.DisplayTypes.IMAGE type nodes.
+
+```js
+"getImageHeight": function (node){
+    return provider.node.getSize(node) * 2;
+}
+```
+
+### Filter node value query
+
+Filters the query generated to retrieve the values on a node.
+
+```js
+"filterNodeValueQuery": function (node, initialQuery) {
+    return initialQuery;
+}
+```
+
+### Filter node count query
+
+Filters the query generated to retrieve the values on a node.
+
+```js
+"filterNodeCountQuery": function (node, initialQuery) {
+    return initialQuery;
+}
+```
+
+### Filter node relation query
+
+Filters the query used to retrieve the values on a node.
+
+```js
+"filterNodeRelationQuery": function (node, initialQuery) {
+    return initialQuery;
+}
+```
