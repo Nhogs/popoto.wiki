@@ -45,8 +45,10 @@ every node having this label.
 
 Defines whether this label can be used as root element of the graph
 query builder.
+
 This property is also used to determine whether the label can be
 displayed in the taxonomy filter.
+
 The default value is true.
 
 ```js
@@ -57,8 +59,10 @@ The default value is true.
 
 Defines whether this label will automatically expend its relations
 when displayed on graph.
+
 If set to true, once displayed additional request will be sent on
 the database to retrieve its relations.
+
 The default value is false.
 
 ```js
@@ -69,8 +73,10 @@ The default value is false.
 
 Defines whether this label will automatically load its available
 data displayed on graph.
+
 If set to true, once displayed additional request will be sent on
 the database to retrieve its possible values.
+
 The default value is false.
 
 ```js
@@ -83,9 +89,11 @@ Defines the list of attribute to return for node of this label.
 All the attributes listed here will be added in generated cypher
 queries and available in result list and in node provider's
 functions.
+
 The default value contains only the Neo4j internal id.
 This id is used by default because it is a convenient way to identify
 a node when nothing is known about its attributes.
+
 But you should really consider using your application attributes
 instead, it is a bad practice to rely on this attribute.
 
@@ -96,6 +104,7 @@ instead, it is a bad practice to rely on this attribute.
 ### Value order by attribute
 
 Defines the attribute used to order the value displayed on node.
+
 Default value is "count" attribute.
 
 ```js
@@ -106,6 +115,7 @@ Default value is "count" attribute.
 
 Defines whether the value query order by is ascending, if false order
 by will be descending.
+
 Default value is false (descending)
 
 ```js
@@ -115,6 +125,7 @@ Default value is false (descending)
 ### Result order by attribute
 
 Defines the attribute used to order the results.
+
 Default value is "null" to disable order by.
 
 ```js
