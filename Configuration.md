@@ -1,7 +1,7 @@
 Lots of graph display configuration are available
 
-* [Node](Configuration-node)
+* [Node](Node-configuration)
 
-* [Link](Configuration-link)
+* [Link](Link-configuration)
 
-* [Taxonomy](Configuration-taxonomy)
+* [Taxonomy](Taxonomy-configuration)
