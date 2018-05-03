@@ -4,3 +4,6 @@ The graph queries generates Cypher queries run on the database. The returned res
 
 Popoto is composed of components and can be included independently anywhere in your web application. It just need to be bound to a container ID in your page and the content will be generated automatically.
 
+<p align="center">
+  <img src ="img/main-eclate.png" />
+</p>
