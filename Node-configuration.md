@@ -28,8 +28,18 @@ All configuration are listed below:
 These attributes are specific to a node label and will be used for
 every node having this label.
 
-* [isSearchable](#Is searchable)
-* [autoExpandRelations](#Auto expand relations)
+* [isSearchable](#is-searchable)
+* [autoExpandRelations](#auto-expand-relations)
+* [isAutoLoadValue](#is-auto-load-value)
+* [returnAttributes](#return-attributes)
+* [valueOrderByAttribute](#value-order-by-attribute)
+* [isValueOrderAscending](#is-value-order-ascending)
+* [resultOrderByAttribute](#result-order-by-attribute)
+* [isResultOrderAscending](#is-result-order-ascending)
+* [constraintAttribute](#constraint-attribute)
+* [displayAttribute](#display-attribute)
+* [getPredefinedConstraints](#get-predefined-constraints)
+* [filterResultQuery](#filter-result-query)
 
 ### Is searchable
 
@@ -37,6 +47,7 @@ Defines whether this label can be used as root element of the graph
 query builder.
 This property is also used to determine whether the label can be
 displayed in the taxonomy filter.
+The default value is true.
 
 ```js
 "isSearchable": true
@@ -48,50 +59,64 @@ Defines whether this label will automatically expend its relations
 when displayed on graph.
 If set to true, once displayed additional request will be sent on
 the database to retrieve its relations.
+The default value is false.
 
 ```js
 "autoExpandRelations": false
 ```
 
-### isAutoLoadValue
+### Is auto load value
 
 Defines whether this label will automatically load its available
 data displayed on graph.
 If set to true, once displayed additional request will be sent on
 the database to retrieve its possible values.
+The default value is false.
 
 ```js
 "isAutoLoadValue": false
 ```
 
-### isSearchable
+### Return attributes
 
-
+Defines the list of attribute to return for node of this label.
+All the attributes listed here will be added in generated cypher
+queries and available in result list and in node provider's
+functions.
+The default value contains only the Neo4j internal id.
+This id is used by default because it is a convenient way to identify
+a node when nothing is known about its attributes.
+But you should really consider using your application attributes
+instead, it is a bad practice to rely on this attribute.
 
 ```js
-"isSearchable": true
+"returnAttributes": [query.NEO4J_INTERNAL_ID]
 ```
 
-### isSearchable
+### Value order by attribute
 
-
+Defines the attribute used to order the value displayed on node.
+Default value is "count" attribute.
 
 ```js
-"isSearchable": true
+"valueOrderByAttribute": "count"
 ```
 
-### isSearchable
+### Is value order ascending
 
-
+Defines whether the value query order by is ascending, if false order
+by will be descending.
+Default value is false (descending)
 
 ```js
-"isSearchable": true
+"isValueOrderAscending": false
 ```
 
-### isSearchable
+### Result order by attribute
 
-
+Defines the attribute used to order the results.
+Default value is "null" to disable order by.
 
 ```js
-"isSearchable": true
+"resultOrderByAttribute": null
 ```
