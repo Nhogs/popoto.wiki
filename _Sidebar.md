@@ -1,4 +1,4 @@
-[[https://popotojs.com/ink-stain.svg|alt="Popoto Logo"|height=210px|width=210px]](https://popotojs.com)
+[[[https://popotojs.com/ink-stain.svg|alt="Popoto Logo"|height=210px|width=210px]]](https://popotojs.com)
 # [Home](Home)
 # [Getting started](Home)
 # [Graph](Graph)
