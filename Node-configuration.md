@@ -131,3 +131,78 @@ Default value is "null" to disable order by.
 ```js
 "resultOrderByAttribute": null
 ```
+
+### Is result order ascending
+
+Defines whether the result query order by is ascending, if false
+order by will be descending.
+
+Default value is true (ascending)
+
+```js
+"isResultOrderAscending": true
+```
+
+### Constraint attribute
+
+Defines the attribute of the node to use in query constraint for
+nodes of this label.
+
+This attribute is used in the generated cypher query to build the
+constraints with selected values.
+
+The default value is the Neo4j internal id.
+
+This id is used by default because it is a convenient way to
+identify a node when nothing is known about its attributes.
+
+But you should really consider using your application attributes
+instead, it is a bad practice to rely on this attribute.
+
+```js
+"constraintAttribute": query.NEO4J_INTERNAL_ID
+```
+
+### Display attribute
+
+Defines the attribute of the node to use by default to display the node.
+This attribute must be present in returnAttributes list.
+
+The default value is undefined.
+
+If undefined the first attribute of the returnAttributes will be used or
+constraintAttribute if the list is empty.
+
+```js
+"displayAttribute": undefined
+```
+
+### Get predefined constraints
+
+Return the list of predefined constraints to add for the given label.
+
+These constraints will be added in every generated Cypher query.
+
+For example if the returned list contain ["$identifier.born > 1976"]
+for "Person" nodes everywhere in popoto.js the generated Cypher
+query will add the constraint "WHERE person.born > 1976"
+
+@returns {Array}
+
+```js
+"getPredefinedConstraints": function () {
+    return [];
+}
+```
+
+### Filter result query
+
+Filters the query generated to retrieve the queries.
+@param initialQuery contains the query as an object structure.
+@returns {}
+
+```js
+"filterResultQuery": function (initialQuery) {
+    return initialQuery;
+}
+```
