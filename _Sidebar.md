@@ -24,7 +24,7 @@
 * [Cypher viewer](Cypher-viewer)
 # [Result](Result)
 # [Configuration](Configuration)
-* [Node](Configuration-node)
+* [Node](Node-configuration)
 * [Link](Configuration-link)
 * [Taxonomy](Configuration-taxonomy)
 # [CSS](CSS)
