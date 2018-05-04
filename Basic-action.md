@@ -9,7 +9,7 @@ To select a value, click on a node and select the wanted value
 
 ## [Remove selection](Remove-selection)
 
-To remove a selection  <img src ="img/cursor/right-click-cursor.png" /> on the wanted node
+To remove a selection  **RIGHT CLICK** on the wanted node
 
 <a href="Remove-selection">
   <img src ="img/graph-action/gif/remove-selection.gif" />
@@ -41,7 +41,7 @@ To perform a AND between values, add several relations and choose the value for 
 
 ## [Not](Not)
 
-To perform a NOT on a value, maintain <img src ="img/cursor/ctrl-cursor.png" /> and click on the wanted node. To remove a NOT on a Value , Reaply the same process
+To perform a NOT on a value, maintain ** CTRL ** and click on the wanted node. To remove a NOT on a Value , Reaply the same process
 
 <a href="Not">
   <img src ="img/graph-action/gif/not.gif" />
