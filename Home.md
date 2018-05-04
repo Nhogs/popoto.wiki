@@ -31,5 +31,5 @@ Popoto is composed of components and can be included independently anywhere in y
     </tr>
 </table>
 
-## Source page example
+## Getting started
 
