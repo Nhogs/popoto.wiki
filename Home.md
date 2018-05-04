@@ -11,25 +11,25 @@ A common example application contains the following components:
   <img src ="img/main-eclate.png" />
 </p>
 
-<table>
-    <tr valign="middle" align="center">
-        <td><a href="Graph"><img width="20" src="img/count/1.png"><br>Graph</a></td>
-        <td width="*">The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.</td>
+<table width="100%">
+    <tr valign="middle">
+        <td width="50px" align="center"><a href="Graph"><img src="img/count/1.png"></a></td>
+        <td width="*"><a href="Graph"><b>Graph</b></a> component is an interactive interface designed to build queries for non technical users, the graph is made of selectable nodes connected to each other by links.</td>
     </tr>
-    <tr valign="middle" align="center">
-        <td><a href="Toolbar"><img width="20" src="img/count/2.png"><br>Toolbar</a></td>
-        <td width="*">The Toolbar is a list of customizable actions available in the graph container.</td>
+    <tr valign="middle">
+        <td  width="50px" align="center"><a href="Toolbar"><img src="img/count/2.png"></a></td>
+        <td width="*"><a href="Toolbar"><b>Toolbar</b></a> is a list of actions available in the graph container.</td>
     </tr>
-    <tr valign="middle" align="center">
-        <td><a href="Taxonomy"><img width="20" src="img/count/3.png"><br>Taxonomy</a></td>
-        <td width="*">The Taxonomy container contains the list of searchable labels in the database.</td>
+    <tr valign="middle">
+        <td width="50px" align="center"><a href="Taxonomy"><img src="img/count/3.png"></a></td>
+        <td width="*"><a href="Taxonomy"><b>Taxonomy</b></a> container contains the list of searchable labels in the database.</td>
     </tr>
-    <tr valign="middle" align="center">
-        <td><a href="Query"><img width="20" src="img/count/4.png"><br>Query</a></td>
-        <td width="*">The Query container shows a representation of the query matching the graph query.</td>
+    <tr valign="middle">
+        <td width="50px" align="center"><a href="Query"><img src="img/count/4.png"></a></td>
+        <td width="*"><a href="Query"><b>Query</b></a> viewers container shows different representation of the corresponding query defined in the Graph component.</td>
     </tr>
-    <tr valign="middle" align="center">
-        <td><a href="Result"><img width="20" src="img/count/5.png"><br>Result</a></td>
-        <td width="*">The Result container displays the results matching the graph query.</td>
+    <tr valign="middle">
+        <td width="50px" align="center"><a href="Result"><img src="img/count/5.png"></a></td>
+        <td width="*"><a href="Result"><b>Result</b></a> container displays the results matching the graph query.</td>
     </tr>
 </table>
