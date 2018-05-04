@@ -8,8 +8,9 @@ Popoto is composed of components and can be included independently anywhere in y
   <img src ="img/main-eclate.png" />
 </p>
 
-1. Graph
-2. Toolbar
-3. Taxonomy
-4. Query 
-5. Result
+1. [Graph](Graph)
+1. 1. desc
+2. [Toolbar](Toolbar)
+3. [Taxonomy](Taxonomy)
+4. [Query](Query)
+5. [Result](Result)
