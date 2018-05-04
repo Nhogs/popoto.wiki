@@ -1,4 +1,5 @@
 Toolbar is a list of button into the top of the graph container
+
 <a>
   <img src ="img/tool-bar/button/show-relation-button.png"/>
 </a>
