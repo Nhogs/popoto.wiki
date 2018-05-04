@@ -1,6 +1,6 @@
 [[[http://www.popotojs.com/logo.png|alt="Popoto Logo"]]](https://popotojs.com)
 # [Home](Home)
-# [Getting started](Home)
+# [Getting started](Home#Getting-started)
 # [Graph](Graph)
 * [Basic action](Basic-action)
   * [Select value](Basic-action#select-value)
