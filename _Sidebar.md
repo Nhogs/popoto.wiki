@@ -19,7 +19,7 @@
   * [Show relation](Show-relation)
   * [Show taxonomy](Show-taxonomy)
 * [Configuration](Graph-configuration)
-# [Taxonomy](taxonomy)
+# [Taxonomy](Taxonomy)
 # [Query](Query)
 * [Query viewer](Query-viewer)
 * [Cypher viewer](Cypher-viewer)
