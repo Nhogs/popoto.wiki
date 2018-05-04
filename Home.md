@@ -1,8 +1,11 @@
 [Popoto.js](https://github.com/Nhogs/popoto) is a JavaScript library built with [D3.js](https://d3js.org) designed to create interactive and customizable visual query builder for [Neo4j](https://neo4j.com) graph databases.
 
-The graph queries generates Cypher queries run on the database. The returned results can also be displayed and customized.
+The graph queries are translated into Cypher and run on the database. Popoto also helps to display and customize the results.
 
-Popoto is composed of components and can be included independently anywhere in your web application. It just need to be bound to a container ID in your page and the content will be generated automatically.
+An application is composed of various components, each one can be included independently anywhere in a web application.
+It just need to be bound to a container ID in an HTML page and the content will be generated automatically.
+
+A common example application contains the following components: 
 
 <p align="center">
   <img src ="img/main-eclate.png" />
