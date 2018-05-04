@@ -17,6 +17,18 @@ Popoto is composed of components and can be included independently anywhere in y
         <td><a href="Toolbar"><img width="20" src="img/count/2.png"> Toolbar</a></td>
         <td width="*">The Toolbar is a list of customizable actions available in the graph container.</td>
     </tr>
+    <tr valign="middle">
+        <td><a href="Toolbar"><img width="20" src="img/count/3.png"> Toolbar</a></td>
+        <td width="*"></td>
+    </tr>
+    <tr valign="middle">
+        <td><a href="Toolbar"><img width="20" src="img/count/4.png"> Toolbar</a></td>
+        <td width="*"></td>
+    </tr>
+    <tr valign="middle" align="center">
+        <td><a href="Result"><p><img width="20" src="img/count/5.png"></p><p>Result</p></a></td>
+        <td width="*">The Result container displays the results matching the graph query.</td>
+    </tr>
 </table>
 
 1. [Graph](Graph)
@@ -27,5 +39,3 @@ Popoto is composed of components and can be included independently anywhere in y
    * The Taxonomy container contains the list of searchable labels in the database.
 4. [Query](Query)
    * The Query container shows a representation of the query matching the graph query.
-5. [Result](Result)
-   * The Result container displays the results matching the graph query.
