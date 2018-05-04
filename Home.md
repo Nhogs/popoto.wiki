@@ -7,3 +7,9 @@ Popoto is composed of components and can be included independently anywhere in y
 <p align="center">
   <img src ="img/main-eclate.png" />
 </p>
+
+1.Graph
+2.Toolbar
+3.Taxonomy
+4.Query 
+5.Result
