@@ -5,6 +5,7 @@ The following list contains all the existing actions used to create a query
 * [Add relation](#add-relation)
 * [Delete relation](#delete-relation)
 * [And](#and)
+* [Or](#or)
 * [Not](#not)
 * [Next value](#next-value)
 
@@ -46,6 +47,12 @@ To perform a AND between values, add several relations and choose the value for 
 
 <a href="And">
   <img src ="img/graph-action/gif/and.gif" />
+</a>
+
+## Or
+
+<a href="Or">
+  <img src ="img/graph-action/gif/or.gif" />
 </a>
 
 ## Not

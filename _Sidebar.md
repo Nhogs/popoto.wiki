@@ -8,6 +8,7 @@
   * [Add relation](Basic-action#add-relation)
   * [Delete relation](Basic-action#delete-relation)
   * [And](Basic-action#and)
+  * [Or](Basic-action#or)
   * [Not](Basic-action#not)
   * [Next value](Basic-action#next-value)
 * [Toolbar](Toolbar)
