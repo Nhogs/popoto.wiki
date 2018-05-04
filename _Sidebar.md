@@ -3,7 +3,7 @@
 # [Getting started](Home)
 # [Graph](Graph)
 * [Basic action](Basic-action)
-  * [Select value](Select-value)
+  * [Select value](#select-value)
   * [Remove selection](Remove-selection)
   * [Add relation](Add-relation)
   * [Delete relation](Delete-relation)
