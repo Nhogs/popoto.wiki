@@ -10,7 +10,7 @@
   * [And](and)
   * [Not](not)
   * [Next value](Next-value)
-* [Tool bar](Tool-bar)
+* [Toolsbar](Tool-bar)
   * [Fit text](Fit-text)
   * [Full screen](Full-screen)
   * [Recenter graph](Recenter-graph)
