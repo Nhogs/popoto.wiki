@@ -10,7 +10,7 @@ Popoto is composed of components and can be included independently anywhere in y
 
 <table>
     <tr valign="middle">
-        <td><a href="Graph"><img width="20" src="img/count/1.png"> Graph</a></td>
+        <td width="100px"><a href="Graph"><img width="20" src="img/count/1.png"> Graph</a></td>
         <td width="*">The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.</td>
     </tr>
     <tr valign="middle">
