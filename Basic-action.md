@@ -1,9 +1,9 @@
 The following list contains all the existing actions used to create a query
 * [Select value](Select-value)
 
-<p>
+<a href="Select-value">
   <img src ="img/graph-action/gif/select-value.gif" />
-</p>
+</a>
 
 * [Remove selection](Remove-selection)
 * [Add relation](Add-relation)
