@@ -34,6 +34,8 @@ A common example application contains the following components:
     </tr>
 </table>
 
+See the list of [Basic-action](Basic-action) available in Graph.
+
 ## Install
 For NPM, `npm install popoto` For Yarn, `yarn add popoto`.
 
