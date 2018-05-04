@@ -41,7 +41,7 @@ To perform a AND between values, add several relations and choose the value for 
 
 ## [Not](Not)
 
-To perform a NOT on a value, maintain ** CTRL ** and click on the wanted node. To remove a NOT on a Value , Reaply the same process
+To perform a NOT on a value, maintain **CTRL** and click on the wanted node. To remove a NOT on a Value , Reaply the same process
 
 <a href="Not">
   <img src ="img/graph-action/gif/not.gif" />
