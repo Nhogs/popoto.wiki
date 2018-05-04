@@ -7,36 +7,141 @@ Toolbar is a list of button into the top of the graph container
 
 
 ## Show relation
-<a href="Show-relation"> 
-  <img src ="img/tool-bar/button/show-relation-button.png" />
+<a>
+  <img src ="img/tool-bar/button/show-relation-button.png"/>
 </a>
+
+Show relation is an option to show or hide relation from the node. 
+
+<p align="center">
+  <img src ="img/tool-bar/gif/show-relation.gif" />
+</p>
+
+The option is available in the toolbar by default
+
+To remove the option of the toolbar add :
+```js
+ popoto.tools.TOGGLE_VIEW_RELATION = false;
+```
+
+To hide the relation by default add :
+```js
+ popoto.graph.DISABLE_RELATION = false;
+```
 
 ## Reset graph
-<a href="Reset-graph">
-  <img src ="img/tool-bar/button/reset-graph-button.png" />
+<a>
+  <img src="img/tool-bar/button/reset-graph-button.png"/>
 </a>
+
+Reset graph is an option to reset the popoto graph in his initial state 
+
+<p align="center">
+  <img src ="img/tool-bar/gif/reset-graph.gif" />
+</p>
+
+The option is available in the toolbar by default
+
+To remove the option of the toolbar add
+```js
+popoto.tools.RESET_GRAPH = false;
+```
+
+To customize the reset graph action show this [example](https://github.com/Nhogs/popoto-examples/tree/master/reset-customization)
 
 ## Show taxonomy
-<a href="Show-taxonomy">
-  <img src ="img/tool-bar/button/show-taxonomy-button.png" />
+<a>
+  <img src="img/tool-bar/button/show-taxonomy-button.png"/>
 </a>
+
+Show taxonomy is an option to show or hide taxonomy panel from the HTML page. 
+
+<p align="center">
+  <img src ="img/tool-bar/gif/show-taxonomy.gif" />
+</p>
+
+To add the option in the toolbar add :
+```js
+ popoto.tools.TOGGLE_TAXONOMY = true;
+```
+
+To add the taxonomy panel add the following div in your ppt-container-graph :
+```html
+ <div id="popoto-taxonomy" class="ppt-taxo-nav">
+ </div>
+```
+
+Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/taxonomy)
 
 ## Recenter graph
-<a href="Recenter-graph">
-  <img src ="img/tool-bar/button/recenter-graph-button.png" />
+<a>
+  <img src="img/tool-bar/button/recenter-graph-button.png"/>
 </a>
+
+Recenter graph is an option to center the popoto graph in the center of the screen
+
+<p align="center">
+  <img src ="img/tool-bar/gif/recenter-graph.gif" />
+</p>
+
+The option is available in the toolbar by default
+
+To remove the option of the toolbar add
+```js
+popoto.tools.CENTER_GRAPH = false;
+```
 
 ## Full screen
-<a href="Full-screen">
+<p>
   <img src ="img/tool-bar/button/full-screen-button.png" />
-</a>
+</p>
+
+Full screen is an option to display the graph in the entire screen.
+
+To add the option in the toolbar add
+```js
+popoto.tools.TOGGLE_FULL_SCREEN = true;
+```
 
 ## Save
-<a href="Save">
-  <img src ="img/tool-bar/button/save-button.png" />
+<a>
+  <img src="img/tool-bar/button/save-button.png"/>
 </a>
 
+Save is an option to save the current state of the graph.
+
+<p align="center">
+  <img src ="img/tool-bar/gif/save.gif" />
+</p>
+
+To add the option in the toolbar add
+```js
+popoto.tools.SAVE_GRAPH = true;
+```
+
+Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/save)
+
 ## Fit text
-<a href="Fit-text">
-  <img src ="img/tool-bar/button/fit-text-button.png" />
+<a>
+  <img src="img/tool-bar/button/fit-text-button.png"/>
 </a>
+
+Fit text is an option to wrap and fit the text inside a popoto node circle to avoid text cutting by node.
+
+<p align="center">
+  <img src ="img/tool-bar/gif/fit-text.gif" />
+</p>
+
+To add the option in the toolbar add
+```js
+popoto.tools.TOGGLE_FIT_TEXT = true;
+```
+
+To use by default the option add
+```js
+popoto.graph.USE_FIT_TEXT = true;
+```
+
+Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/fit-text)
+
+The code to fit the text is inspired by a [Mike Bostock](https://github.com/mbostock) example found [here](https://beta.observablehq.com/@mbostock/fit-text-to-circle)
