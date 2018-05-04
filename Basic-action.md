@@ -9,7 +9,7 @@ To select a value, click on a node and select the wanted value
 
 ## [Remove selection](Remove-selection)
 
-To remove a selection, RIGHT click on the wanted node
+To remove a selection, <img src ="img/cursor/ctrl-cursor" /> on the wanted node
 
 <a href="Remove-selection">
   <img src ="img/graph-action/gif/remove-selection.gif" />
