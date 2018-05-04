@@ -8,7 +8,7 @@ The following list contains all the existing actions used to create a query
 * [Not](#not)
 * [Next value](#next-value)
 
-## [Select value](Select-value)
+## Select value
 
 To select a value, click on a node and select the wanted value
 
@@ -16,7 +16,7 @@ To select a value, click on a node and select the wanted value
   <img src ="img/graph-action/gif/select-value.gif" />
 </a>
 
-## [Remove selection](Remove-selection)
+## Remove selection
 
 To remove a selection  **RIGHT CLICK** on the wanted node
 
@@ -24,7 +24,7 @@ To remove a selection  **RIGHT CLICK** on the wanted node
   <img src ="img/graph-action/gif/remove-selection.gif" />
 </a>
 
-## [Add relation](Add-relation)
+## Add relation
 
 To add relation click on the wanted relation
 
@@ -32,7 +32,7 @@ To add relation click on the wanted relation
   <img src ="img/graph-action/gif/add-relation.gif" />
 </a>
 
-## [Delete relation](Delete-relation)
+## Delete relation
 
 To Delete a relation click on link corresponding of the wanted relation
 
@@ -40,7 +40,7 @@ To Delete a relation click on link corresponding of the wanted relation
   <img src ="img/graph-action/gif/delete-relation.gif" />
 </a>
 
-## [And](and)
+## And
 
 To perform a AND between values, add several relations and choose the value for each relation selected
 
@@ -48,7 +48,7 @@ To perform a AND between values, add several relations and choose the value for 
   <img src ="img/graph-action/gif/and.gif" />
 </a>
 
-## [Not](Not)
+## Not
 
 To perform a NOT on a value, maintain **CTRL** and click on the wanted node. To remove a NOT on a Value , Reaply the same process
 
@@ -56,7 +56,7 @@ To perform a NOT on a value, maintain **CTRL** and click on the wanted node. To 
   <img src ="img/graph-action/gif/not.gif" />
 </a>
 
-## [Next value](Next-value)
+## Next value
 
 To navigate into all the values, click on the arrow to show next/previous value
 
