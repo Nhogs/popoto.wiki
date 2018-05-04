@@ -9,8 +9,12 @@ Popoto is composed of components and can be included independently anywhere in y
 </p>
 
 1. [Graph](Graph)
-1. 1. desc
+   * The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.
 2. [Toolbar](Toolbar)
+   * The Toolbar is a list of customizable actions available in the graph container.
 3. [Taxonomy](Taxonomy)
+   * The Taxonomy container contains the list of searchable labels in the database.
 4. [Query](Query)
+   * The Query container shows a representation of the query matching the graph query.
 5. [Result](Result)
+   * The Result container displays the results matching the graph query.
