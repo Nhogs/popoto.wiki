@@ -10,23 +10,23 @@ Popoto is composed of components and can be included independently anywhere in y
 
 <table>
     <tr valign="middle" align="center">
-        <td><a href="Graph"><img width="20" src="img/count/1.png"> Graph</a></td>
+        <td><a href="Graph"><img width="20" src="img/count/1.png"><br>Graph</a></td>
         <td width="*">The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.</td>
     </tr>
     <tr valign="middle" align="center">
-        <td><a href="Toolbar"><img width="20" src="img/count/2.png"> Toolbar</a></td>
+        <td><a href="Toolbar"><img width="20" src="img/count/2.png"><br>Toolbar</a></td>
         <td width="*">The Toolbar is a list of customizable actions available in the graph container.</td>
     </tr>
     <tr valign="middle" align="center">
-        <td><a href="Taxonomy"><img width="20" src="img/count/3.png"> Taxonomy</a></td>
+        <td><a href="Taxonomy"><img width="20" src="img/count/3.png"><br>Taxonomy</a></td>
         <td width="*">The Taxonomy container contains the list of searchable labels in the database.</td>
     </tr>
     <tr valign="middle" align="center">
-        <td><a href="Query"><img width="20" src="img/count/4.png"> Query</a></td>
+        <td><a href="Query"><img width="20" src="img/count/4.png"><br>Query</a></td>
         <td width="*">The Query container shows a representation of the query matching the graph query.</td>
     </tr>
     <tr valign="middle" align="center">
-        <td><a href="Result"><img width="20" src="img/count/5.png"> Result</a></td>
+        <td><a href="Result"><img width="20" src="img/count/5.png"><br>Result</a></td>
         <td width="*">The Result container displays the results matching the graph query.</td>
     </tr>
 </table>
