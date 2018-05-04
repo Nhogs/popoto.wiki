@@ -57,4 +57,4 @@ For source version:
 <script src="https://unpkg.com/popoto/dist/popoto.js"></script>
 ```
 
-See an detailed example page in [Getting started](Getting-started).
+See a detailed example page in [Getting started](Getting-started).
