@@ -18,7 +18,6 @@
   * [Full screen](Toolbar#Full-screen)
   * [Save](Toolbar#Save)
   * [Fit text](Toolbar#Fit-text)
-  
 * [Configuration](Graph-configuration)
 # [Taxonomy](Taxonomy)
 # [Query](Query)
