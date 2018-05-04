@@ -1,4 +1,4 @@
-Tool bar is a list of button into the top of the graph container
+Toolbar is a list of button into the top of the graph container
 
 <p>
   <img src ="img/tool-bar/button/tool-bar-button.png" />
