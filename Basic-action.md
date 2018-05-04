@@ -38,5 +38,5 @@ The following list contains all the existing actions used to create a query
 * [Next value](Next-value)
 
 <a href="Next-value">
-  <img src ="img/graph-action/gif/next-value.gif" />
+  <img src ="img/graph-action/gif/next-value-page.gif" />
 </a>
