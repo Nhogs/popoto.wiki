@@ -8,6 +8,17 @@ Popoto is composed of components and can be included independently anywhere in y
   <img src ="img/main-eclate.png" />
 </p>
 
+<table>
+    <tr valign="middle">
+        <td><a href="Graph"><img width="20" src="img/count/1.png"> Graph</a></td>
+        <td width="*">The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.</td>
+    </tr>
+    <tr valign="middle">
+        <td><a href="Toolbar"><img width="20" src="img/count/2.png"> Toolbar</a></td>
+        <td width="*">The Toolbar is a list of customizable actions available in the graph container.</td>
+    </tr>
+</table>
+
 1. [Graph](Graph)
    * The Graph component is an interactive and visual interface designed to build cypher query for non technical users, the graph is made of selectable nodes connected to each other by links.
 2. [Toolbar](Toolbar)
