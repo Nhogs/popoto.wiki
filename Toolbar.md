@@ -4,7 +4,7 @@ Toolbar is a list of button into the top of the graph container
   <img src ="img/tool-bar/button/tool-bar-button.png" />
 </p>
 
-Click the image to have more information about the option.
+
 
 ## Show relation
 <a href="Show-relation"> 
