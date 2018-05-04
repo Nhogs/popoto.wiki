@@ -33,3 +33,28 @@ A common example application contains the following components:
         <td width="*"><a href="Result"><b>Result</b></a> container displays the results matching the graph query.</td>
     </tr>
 </table>
+
+## Install
+For NPM, `npm install popoto` For Yarn, `yarn add popoto`.
+
+[![NPM](https://nodei.co/npm/popoto.png?compact=true)](https://www.npmjs.com/package/popoto)
+
+You can also load directly from [unpkg](https://unpkg.com/popoto/)
+Example:
+```html
+<!-- Add default CSS reference -->
+<link rel="stylesheet" href="https://unpkg.com/popoto/dist/popoto.min.css">
+```
+
+```html
+<!-- Add Popoto script reference, will default to popoto.min.js -->
+<script src="https://unpkg.com/popoto"></script>
+```
+
+For source version:
+```html
+<!-- Add Popoto script reference -->
+<script src="https://unpkg.com/popoto/dist/popoto.js"></script>
+```
+
+See an detailed example page in [Getting started](Getting-started).
