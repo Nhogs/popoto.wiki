@@ -3,22 +3,22 @@ Toolbar is a list of button into the top of the graph container
 <a href="#show-relation">
   <img src ="img/tool-bar/button/show-relation-button.png"/>
 </a>
-<a href="Graph">
+<a href="#reset-graph">
   <img src="img/tool-bar/button/reset-graph-button.png"/>
 </a>
-<a href="Graph">
+<a href="#show-taxonomy">
   <img src="img/tool-bar/button/show-taxonomy-button.png"/>
 </a>
-<a>
+<a href="#recenter-graph">
   <img src="img/tool-bar/button/recenter-graph-button.png"/>
 </a>
-<a>
+<a href="#full-screen">
   <img src ="img/tool-bar/button/full-screen-button.png" />
 </a>
-<a>
+<a href="#save">
   <img src="img/tool-bar/button/save-button.png"/>
 </a>
-<a>
+<a href="#fit-text">
   <img src="img/tool-bar/button/fit-text-button.png"/>
 </a>
 
