@@ -23,11 +23,12 @@ Toolbar is a list of button into the top of the graph container
 </a>
 
 ## Show relation
-  <img src ="img/tool-bar/button/show-relation-button.png"/>
+
+<img src ="img/tool-bar/button/show-relation-button.png"/>
 
 Show relation is an option to show or hide relation from the node. 
 
- <img src ="img/tool-bar/gif/show-relation.gif" />
+<img src ="img/tool-bar/gif/show-relation.gif" />
 
 The option is available in the toolbar by default
 
@@ -42,15 +43,14 @@ To hide the relation by default add :
 ```
 
 ## Reset graph
-<a>
-  <img src="img/tool-bar/button/reset-graph-button.png"/>
-</a>
+
+
+ <img src="img/tool-bar/button/reset-graph-button.png"/>
+
 
 Reset graph is an option to reset the popoto graph in his initial state 
 
-<p>
-  <img src ="img/tool-bar/gif/reset-graph.gif" />
-</p>
+<img src ="img/tool-bar/gif/reset-graph.gif" />
 
 The option is available in the toolbar by default
 
@@ -62,15 +62,15 @@ popoto.tools.RESET_GRAPH = false;
 To customize the reset graph action show this [example](https://github.com/Nhogs/popoto-examples/tree/master/reset-customization)
 
 ## Show taxonomy
-<a>
-  <img src="img/tool-bar/button/show-taxonomy-button.png"/>
-</a>
+
+<img src="img/tool-bar/button/show-taxonomy-button.png"/>
+
 
 Show taxonomy is an option to show or hide taxonomy panel from the HTML page. 
 
-<p>
-  <img src ="img/tool-bar/gif/show-taxonomy.gif" />
-</p>
+
+<img src ="img/tool-bar/gif/show-taxonomy.gif" />
+
 
 To add the option in the toolbar add :
 ```js
@@ -86,15 +86,12 @@ To add the taxonomy panel add the following div in your ppt-container-graph :
 Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/taxonomy)
 
 ## Recenter graph
-<a>
-  <img src="img/tool-bar/button/recenter-graph-button.png"/>
-</a>
+
+<img src="img/tool-bar/button/recenter-graph-button.png"/>
 
 Recenter graph is an option to center the popoto graph in the center of the screen
 
-<p>
-  <img src ="img/tool-bar/gif/recenter-graph.gif" />
-</p>
+<img src ="img/tool-bar/gif/recenter-graph.gif" />
 
 The option is available in the toolbar by default
 
@@ -104,9 +101,8 @@ popoto.tools.CENTER_GRAPH = false;
 ```
 
 ## Full screen
-<p>
-  <img src ="img/tool-bar/button/full-screen-button.png" />
-</p>
+
+<img src ="img/tool-bar/button/full-screen-button.png" />
 
 Full screen is an option to display the graph in the entire screen.
 
@@ -116,15 +112,12 @@ popoto.tools.TOGGLE_FULL_SCREEN = true;
 ```
 
 ## Save
-<a>
-  <img src="img/tool-bar/button/save-button.png"/>
-</a>
+
+<img src="img/tool-bar/button/save-button.png"/>
 
 Save is an option to save the current state of the graph.
 
-<p>
-  <img src ="img/tool-bar/gif/save.gif" />
-</p>
+<img src ="img/tool-bar/gif/save.gif" />
 
 To add the option in the toolbar add
 ```js
@@ -134,15 +127,12 @@ popoto.tools.SAVE_GRAPH = true;
 Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/save)
 
 ## Fit text
-<a>
-  <img src="img/tool-bar/button/fit-text-button.png"/>
-</a>
+
+<img src="img/tool-bar/button/fit-text-button.png"/>
 
 Fit text is an option to wrap and fit the text inside a popoto node circle to avoid text cutting by node.
 
-<p>
-  <img src ="img/tool-bar/gif/fit-text.gif" />
-</p>
+<img src ="img/tool-bar/gif/fit-text.gif" />
 
 To add the option in the toolbar add
 ```js
