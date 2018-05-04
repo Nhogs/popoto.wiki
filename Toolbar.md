@@ -1,12 +1,12 @@
 Toolbar is a list of button into the top of the graph container
 
-<a>
+<a href="#show-relation">
   <img src ="img/tool-bar/button/show-relation-button.png"/>
 </a>
-<a>
+<a href="Graph">
   <img src="img/tool-bar/button/reset-graph-button.png"/>
 </a>
-<a>
+<a href="Graph">
   <img src="img/tool-bar/button/show-taxonomy-button.png"/>
 </a>
 <a>
