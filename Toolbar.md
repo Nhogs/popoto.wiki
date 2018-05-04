@@ -4,8 +4,6 @@ Toolbar is a list of button into the top of the graph container
   <img src ="img/tool-bar/button/tool-bar-button.png" />
 </p>
 
-
-
 ## Show relation
 <a>
   <img src ="img/tool-bar/button/show-relation-button.png"/>
@@ -13,7 +11,7 @@ Toolbar is a list of button into the top of the graph container
 
 Show relation is an option to show or hide relation from the node. 
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/show-relation.gif" />
 </p>
 
@@ -36,7 +34,7 @@ To hide the relation by default add :
 
 Reset graph is an option to reset the popoto graph in his initial state 
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/reset-graph.gif" />
 </p>
 
@@ -56,7 +54,7 @@ To customize the reset graph action show this [example](https://github.com/Nhogs
 
 Show taxonomy is an option to show or hide taxonomy panel from the HTML page. 
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/show-taxonomy.gif" />
 </p>
 
@@ -80,7 +78,7 @@ Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/tax
 
 Recenter graph is an option to center the popoto graph in the center of the screen
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/recenter-graph.gif" />
 </p>
 
@@ -110,7 +108,7 @@ popoto.tools.TOGGLE_FULL_SCREEN = true;
 
 Save is an option to save the current state of the graph.
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/save.gif" />
 </p>
 
@@ -128,7 +126,7 @@ Try live example [here](https://github.com/Nhogs/popoto-examples/tree/master/sav
 
 Fit text is an option to wrap and fit the text inside a popoto node circle to avoid text cutting by node.
 
-<p align="center">
+<p>
   <img src ="img/tool-bar/gif/fit-text.gif" />
 </p>
 
