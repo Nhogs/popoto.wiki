@@ -1,6 +1,15 @@
 The following list contains all the existing actions used to create a query
 ## [Select value](Select-value)
 
+* [Select value](#select-value)
+* [Remove selection](#remove-selection)
+* [Add relation](#add-relation)
+* [Delete relation](#delete-relation)
+* [And](#and)
+* [Not](#not)
+* [Next value](#next-value)
+
+
 To select a value, click on a node and select the wanted value
 
 <a href="Select-value">
