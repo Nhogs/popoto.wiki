@@ -15,7 +15,7 @@
   * [Show relation](Toolbar#show-relation)
   * [Reset graph](Toolbar#reset-graph)
   * [Show taxonomy](Toolbar#show-taxonomy)
-  * [Recenter graph](Toolbar#Recenter-graph)
+  * [Center graph](Toolbar#Center-graph)
   * [Full screen](Toolbar#Full-screen)
   * [Save](Toolbar#Save)
   * [Fit text](Toolbar#Fit-text)
