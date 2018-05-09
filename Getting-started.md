@@ -1,42 +1,40 @@
+To use popoto on your data you can follow this guide:
+
+## Create an html file
+
+In this page reference Popoto CSS, JavaScript files and dependencies direclty from your installation or loaded from [unpkg](https://unpkg.com/popoto/)
+
+Example:
+```html
+<!-- Add default CSS reference -->
+<link rel="stylesheet" href="https://unpkg.com/popoto/dist/popoto.min.css">
+```
+
+```html
+<!-- Add Popoto script reference, will default to popoto.min.js -->
+<script src="https://unpkg.com/popoto"></script>
+```
+
+For source version:
+```html
+<!-- Add Popoto script reference -->
+<script src="https://unpkg.com/popoto/dist/popoto.js"></script>
+```
+
+## Add containers for the components to use:
+
 ```html
 <!DOCTYPE html>
 <html>
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html" charset="UTF-8">
-    <title>Popoto Search</title>
+    <title>Popoto example</title>
     <link rel="stylesheet" href="dist/popoto.min.css">
-    <style>
-        #popoto-graph:fullscreen {
-            width: 100%;
-            height: 100%;
-        }
-
-        #popoto-graph:-webkit-full-screen {
-            width: 100%;
-            height: 100%;
-        }
-
-        #popoto-graph:-moz-full-screen {
-            width: 100%;
-            height: 100%;
-        }
-
-        #popoto-graph:-ms-fullscreen {
-            width: 100%;
-            height: 100%;
-        }
-    </style>
 </head>
+
 <body class="ppt-body">
 
-<header class="ppt-header">
-</header>
-
 <section class="ppt-section-main">
-    <div class="ppt-section-header">
-        <span class="ppt-header-span">Graph</span> search
-    </div>
 
     <div class="ppt-container-graph">
         <nav id="popoto-taxonomy" class="ppt-taxo-nav">
@@ -68,13 +66,13 @@
 
 <!-- Required scripts -->
 
-<!-- Jquery is only used in popoto.js to send ajax POST request on Neo4j REST API -->
-<!-- This dependency will definitely be removed in future releases -->
 <script src="https://unpkg.com/jquery" charset="utf-8"></script>
 <script src="https://unpkg.com/d3" charset="utf-8"></script>
 <script src="dist/popoto.min.js" charset="utf-8"></script>
+```
 
-<script>
+## Define the credentials to access the database
+```js
     /**
      * URL used to access Neo4j REST API to execute queries.
      * Update this parameter to your running server instance.
@@ -90,10 +88,15 @@
      * "btoa" is a JavaScript function that can be used to encode the user and password value in base64 but it is recommended to directly use the Base64 value.
      *
      *  For example Base64 encoded value of "neo4j:password" is "bmVvNGo6cGFzc3dvcmQ="
-     *  Note that it is not a safe way to keep credentials as anyone can have access to this code in your web page.
+     *
+     ********************************************************************************************************
+     *  /!\ It is not a safe way to keep these credentials in the page as anyone can have access to this code in your web page.
+     ********************************************************************************************************
      */
-    //popoto.rest.AUTHORIZATION = "Basic " + btoa("neo4j:password");
+     popoto.rest.AUTHORIZATION = "Basic " + btoa("neo4j:password");
+```
 
+```js
     /**
      * Define the Label provider you need for your application.
      * This configuration is mandatory and should contain at least all the labels you could find in your graph model.
