@@ -24,6 +24,7 @@
 # [Query](Query)
 * [Query viewer](Query-viewer)
 * [Cypher viewer](Cypher-viewer)
+* [Configuration](Query-configuration)
 # [Result](Result)
 # [Configuration](Configuration)
 * [Node](Node-configuration)
