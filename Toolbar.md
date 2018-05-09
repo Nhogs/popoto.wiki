@@ -9,7 +9,7 @@ The toolbar is a list of button on the top of the graph containing actions.
 <a href="#show-taxonomy">
   <img src="img/tool-bar/button/show-taxonomy-button.png"/>
 </a>
-<a href="#recenter-graph">
+<a href="#center-graph">
   <img src="img/tool-bar/button/recenter-graph-button.png"/>
 </a>
 <a href="#full-screen">
