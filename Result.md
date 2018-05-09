@@ -1,12 +1,15 @@
-The result container display your popoto search results
+The result container display the result matching the graph query.
 
 <p align="center">
   <img src ="img/result/result.png" />
 </p>
 
+It is generated in the container having the following Id:
 ```js
 result.containerId = "popoto-results";
+```
 
+```js
 popoto<result.RESULTS_PAGE_SIZE = 10;
 
 /**
