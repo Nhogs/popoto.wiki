@@ -1,7 +1,10 @@
+
+Define the relations donuts margin and width.
 ```js
-// Node ellipse size used by default for text nodes.
 popoto.graph.node.DONUTS_MARGIN = 0;
 popoto.graph.node.DONUT_WIDTH = 20;
+```
+```js
 
 // Number of nodes displayed per page during value selection.
 popoto.graph.node.PAGE_SIZE = 10;
