@@ -7,3 +7,19 @@ The query components display a text or Cypher representation of the graphical qu
 <p align="center">
   <img src ="img/query/query-viewer/query-viewer.png" />
 </p>
+
+The Cypher viewer will be generated in the container having this id:
+```js
+popoto.cypherviewer.containerId = "popoto-cypher";
+```
+
+The Query viewer will be generated in the container having this id:
+```js
+popoto.queryviewer.containerId = "popoto-query";
+```
+
+The labels can be customized with these properties
+```js
+popoto.queryviewer.QUERY_STARTER = "I'm looking for";
+popoto.queryviewer.CHOOSE_LABEL = "choose";
+```
