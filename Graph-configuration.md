@@ -1,4 +1,4 @@
-
+```js
 // Node ellipse size used by default for text nodes.
 popoto.graph.node.DONUTS_MARGIN = 0;
 popoto.graph.node.DONUT_WIDTH = 20;
@@ -19,3 +19,4 @@ popoto.graph.link.SHOW_MARKER = false;
 
 popoto.graph.WHEEL_ZOOM_ENABLED = true;
 
+```
