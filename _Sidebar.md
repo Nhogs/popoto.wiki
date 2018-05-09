@@ -31,4 +31,4 @@
 * [Link](Link-configuration)
 * [Taxonomy](Taxonomy-configuration)
 # [CSS](CSS)
-# [Examples](https://github.com/Nhogs/popoto-examples)
+# [Examples](https://github.com/Nhogs/popoto-examples#popoto-examples)
