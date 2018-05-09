@@ -1,17 +1,17 @@
-The following list contains all the existing actions used to create a query
+The following list details the basic actions available in the graph to create a query:
 
 * [Select value](#select-value)
 * [Remove selection](#remove-selection)
 * [Add relation](#add-relation)
 * [Delete relation](#delete-relation)
-* [And](#and)
-* [Or](#or)
-* [Not](#not)
+* [Create And constraints](#and)
+* [Create Or constraints](#or)
+* [Negate a node](#not)
 * [Next value](#next-value)
 
 ## Select value
 
-To select a value, click on a node and select the wanted value
+To select a value, click on a node and select the desired value.
 
 <a href="Select-value">
   <img src ="img/graph-action/gif/select-value.gif" />
@@ -19,7 +19,7 @@ To select a value, click on a node and select the wanted value
 
 ## Remove selection
 
-To remove a selection  **RIGHT CLICK** on the wanted node
+To remove a selection **RIGHT CLICK** on the node containing the desired value. If the node contains multiple value the last one will be removed first.
 
 <a href="Remove-selection">
   <img src ="img/graph-action/gif/remove-selection.gif" />
@@ -27,7 +27,7 @@ To remove a selection  **RIGHT CLICK** on the wanted node
 
 ## Add relation
 
-To add relation click on the wanted relation
+To add relations on a node, click on the desired relation around the node.
 
 <a href="Add-relation">
   <img src ="img/graph-action/gif/add-relation.gif" />
@@ -35,7 +35,7 @@ To add relation click on the wanted relation
 
 ## Delete relation
 
-To Delete a relation click on link corresponding of the wanted relation
+To delete a relation click on the link corresponding to the relation. If the node contains additional relation the full branch is removed.
 
 <a href="Delete-relation">
   <img src ="img/graph-action/gif/delete-relation.gif" />
@@ -43,7 +43,7 @@ To Delete a relation click on link corresponding of the wanted relation
 
 ## And
 
-To perform a AND between values, add several relations and choose the value for each relation selected
+To perform a AND between values, add several relations and choose the value for each relation added.
 
 <a href="And">
   <img src ="img/graph-action/gif/and.gif" />
@@ -51,13 +51,15 @@ To perform a AND between values, add several relations and choose the value for 
 
 ## Or
 
+To perform a OR between values, add several value on the same node.
+
 <a href="Or">
   <img src ="img/graph-action/gif/or.gif" />
 </a>
 
 ## Not
 
-To perform a NOT on a value, maintain **CTRL** and click on the wanted node. To remove a NOT on a Value , Reaply the same process
+To perform a NOT on a value or a relation, use **CTRL** + **click** on the desired node, if one or more value is selected the negation will target the value, if no value is selected it will filter all node having the relation. Use **CTRL** + **click** again on the node to cancel the negation.
 
 <a href="Not">
   <img src ="img/graph-action/gif/not.gif" />
@@ -65,7 +67,7 @@ To perform a NOT on a value, maintain **CTRL** and click on the wanted node. To 
 
 ## Next value
 
-To navigate into all the values, click on the arrow to show next/previous value
+To navigate into the values, click on the arrow to show next/previous value page.
 
 <a href="Next-value">
   <img src ="img/graph-action/gif/next-value-page.gif" />
