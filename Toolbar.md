@@ -1,4 +1,4 @@
-The toolbar is a list of button on the top of the graph containing actions.
+The toolbar is a list of buttons on the top of the graph.
 
 <a href="#show-relation">
   <img src ="img/tool-bar/button/show-relation-button.png"/>
