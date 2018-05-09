@@ -127,7 +127,7 @@ To add the option in the toolbar add
 popoto.tools.TOGGLE_FIT_TEXT = true;
 ```
 
-To use activate by default the option add
+To activate by default the option add
 ```js
 popoto.graph.USE_FIT_TEXT = true;
 ```
