@@ -1,4 +1,4 @@
-Graph display configuration are available here
+Popoto graph is highly customizable using configuration on these elements:
 
 * [Node](Node-configuration)
 
