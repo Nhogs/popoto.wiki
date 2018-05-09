@@ -1,9 +1,13 @@
-The graph is an interactive interface of popoto used to build and execute neo4j cypher query, the graph is made of nodes connected to each other by links corresponding of the data returned by neo4j database.
+The graph is an interactive interface designed to build Neo4j Cypher queries, the graph is composed of nodes connected to each other by links corresponding to the data stored in the Neo4j database. The graph is dynamically updated with the database content.
 
-To create query with the graph interface see all [Basic action](Basic-action)
+<p align="center">
+  <img src ="img/graph/graph.png" />
+</p>
 
-Many actions is comes with the graph in the [toolbar](Toolbar) to perform actions, actions who modifing the graph display or the query generated
+To create and manipulate queries in the graph interface see all [basic actions](Basic-action).
 
-Lots of graph display configuration are available, all listed [here](Graph-configuration)
+Many options to manipulate the graph are available in the [toolbar](Toolbar).
 
-The Root node is the root search parameter used in the graph query builder,
+The graph display can be customized using [graph configuration](Graph-configuration).
+
+The root node of the graph correspond to the main node label to search.
