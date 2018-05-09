@@ -59,7 +59,7 @@ To perform a OR between values, add several value on the same node.
 
 ## Not
 
-To perform a NOT on a value or a relation, use **CTRL** + **click** on the desired node, if one or more value is selected the negation will target the value, if no value is selected it will filter all node having the relation. Use **CTRL** + **click** again on the node to cancel the negation.
+To perform a NOT on a value or a relation, use **CTRL** + **Click** on the desired node, if one or more value is selected the negation will target the value, if no value is selected it will filter all node having the relation. Use **CTRL** + **Click** again on the node to cancel the negation.
 
 <a href="Not">
   <img src ="img/graph-action/gif/not.gif" />
