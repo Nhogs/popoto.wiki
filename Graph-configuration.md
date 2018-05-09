@@ -1,4 +1,4 @@
-The graph component can be tuned with Properties described below:
+The graph component can be customized with properties:
 
 Define the relations donuts margin and width.
 ```js
