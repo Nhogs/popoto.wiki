@@ -5,4 +5,4 @@
 
 ***
 
-Copyright &copy; [NHOGS Interactive](https://nhogs.com)
+Copyright &copy; 2018 [NHOGS Interactive](https://nhogs.com)
