@@ -1,8 +1,12 @@
 The query components display a text or Cypher representation of the graphical query.
 
+## Cypher viewer
+
 <p align="center">
   <img src ="img/query/cypher-viewer/cypher-viewer.png" />
 </p>
+
+## Query viewer
 
 <p align="center">
   <img src ="img/query/query-viewer/query-viewer.png" />
