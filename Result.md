@@ -1,7 +1,7 @@
 The result container display the result matching the graph query.
 
 <p align="center">
-  <img src ="img/result/result.png" />
+  <img src ="img/graph/result.png" />
 </p>
 
 It is generated in the container having the following Id:
