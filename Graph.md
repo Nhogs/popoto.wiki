@@ -18,5 +18,5 @@ The root node of the graph correspond to the main node label to search.
 After any changes in the graph the query is updated to refresh the matching [results](Result).
 
 <p align="center">
-  <img src ="img/graph/cypher.png" />
+  <img src ="img/graph/result.png" />
 </p>
