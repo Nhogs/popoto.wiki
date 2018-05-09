@@ -6,26 +6,26 @@ The result container display the result matching the graph query.
 
 It is generated in the container having the following Id:
 ```js
-result.containerId = "popoto-results";
+popoto.result.containerId = "popoto-results";
 ```
 
+The number of result displayed are defined by this property
 ```js
-popoto<result.RESULTS_PAGE_SIZE = 10;
+popoto.result.RESULTS_PAGE_SIZE = 10;
+```
 
-/**
- * Register a listener to the result count event.
- * This listener will be called on evry result change with total result count.
- */
-result.onTotalResultCount = function (listener) {
-    result.resultCountListeners.push(listener);
-};
+It is possible to register a listener to get the total result count.
+This listener will be called on every result change with the total result count matching the query.
+```js
+popoto.result.onTotalResultCount(function (count) {
+    // Use total result count here.
+});
+```
 
-result.onResultReceived = function (listener) {
-    result.resultListeners.push(listener);
-};
-
-result.onGraphResultReceived = function (listener) {
-    result.graphResultListeners.push(listener);
-};
-
+It is also possible to register a listener to get the result list to use them.
+This listener will be called on every result change with the total result count matching the query.
+```js
+popoto.result.onResultReceived(function (results) {
+   // Use results here.
+});
 ```
