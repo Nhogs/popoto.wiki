@@ -13,12 +13,12 @@ The following list details the basic actions available in the graph to create a 
 
 To select a value, click on a node and select the desired value.
 
-  <img src ="img/graph-action/gif/select-value.gif" />
+<img src ="img/graph-action/gif/select-value.gif" />
 
 
-  <img src ="img/graph-action/img/basic-query.png" />
-      <p align="center">**↓**</p>              
-  <img src ="img/graph-action/img/value-selected-query.png" />
+<img src ="img/graph-action/img/basic-query.png" />
+<p align="center">↓</p>              
+<img src ="img/graph-action/img/value-selected-query.png" />
 
 
 ## Remove selection
@@ -29,7 +29,7 @@ To remove a selection **RIGHT CLICK** on the node containing the desired value. 
 
 
 <img src ="img/graph-action/img/value-selected-query.png" />
-                    ↓
+<p align="center">↓</p>   
 <img src ="img/graph-action/img/basic-query.png" />
 
 
@@ -37,19 +37,19 @@ To remove a selection **RIGHT CLICK** on the node containing the desired value. 
 
 To add relations on a node, click on the desired relation around the node.
 
-  <img src ="img/graph-action/gif/add-relation.gif" />
+<img src ="img/graph-action/gif/add-relation.gif" />
 
 ## Delete relation
 
 To delete a relation click on the link corresponding to the relation. If the node contains additional relation the full branch is removed.
 
-  <img src ="img/graph-action/gif/delete-relation.gif" />
+<img src ="img/graph-action/gif/delete-relation.gif" />
 
 ## And
 
 To perform a AND between values, add several relations and choose the value for each relation added.
 
- <img src ="img/graph-action/gif/and.gif" />
+<img src ="img/graph-action/gif/and.gif" />
 
 ## Or
 
@@ -59,9 +59,9 @@ To perform a OR between values, add several value on the same node.
 
 
 <img src ="img/graph-action/img/basic-query.png" />
-                    ↓
+<p align="center">↓</p>   
 <img src ="img/graph-action/img/or-query-1.png" />
-                    ↓
+<p align="center">↓</p>   
 <img src ="img/graph-action/img/or-query-2.png" />
 
 ## Not
@@ -72,7 +72,7 @@ To perform a NOT on a value or a relation, use **CTRL** + **Click** on the desir
 
 
 <img src ="img/graph-action/img/basic-query.png" />
-                    ↓
+<p align="center">↓</p>   
 <img src ="img/graph-action/img/not-query.png" />
 
 ## Next value
