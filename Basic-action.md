@@ -16,6 +16,9 @@ To select a value, click on a node and select the desired value.
 <a href="Select-value">
   <img src ="img/graph-action/gif/select-value.gif" />
 </a>
+<a href="Select-value">
+  <img src ="img/graph-action/gif/select-value-query.gif" />
+</a>
 
 ## Remove selection
 
