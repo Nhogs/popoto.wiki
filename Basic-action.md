@@ -17,7 +17,7 @@ To select a value, click on a node and select the desired value.
 
 
   <img src ="img/graph-action/img/basic-query.png" />
-                    ↓
+      <p align="center">**↓**</p>              
   <img src ="img/graph-action/img/value-selected-query.png" />
 
 
