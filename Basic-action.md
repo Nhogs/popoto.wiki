@@ -51,10 +51,9 @@ To perform a AND between values, add several relations and choose the value for 
 
 To perform a OR between values, add several value on the same node.
 
-<p align="center"><img src ="img/graph-action/gif/or.gif"/></p>
-
-
 <p align="center"><img src ="img/graph-action/img/basic-query.png"/></p>
+<p align="center">:arrow_down:</p>   
+<p align="center"><img src ="img/graph-action/gif/or.gif"/></p>
 <p align="center">:arrow_down:</p>   
 <p align="center"><img src ="img/graph-action/img/or-query-1.png"/></p>
 <p align="center">:arrow_down:</p>   
@@ -64,10 +63,9 @@ To perform a OR between values, add several value on the same node.
 
 To perform a NOT on a value or a relation, use **CTRL** + **Click** on the desired node, if one or more value is selected the negation will target the value, if no value is selected it will filter all node having the relation. Use **CTRL** + **Click** again on the node to cancel the negation.
 
-<p align="center"><img src ="img/graph-action/gif/not.gif"/></p>
-
-
 <p align="center"><img src ="img/graph-action/img/basic-query.png"/></p>
+<p align="center">:arrow_down:</p>   
+<p align="center"><img src ="img/graph-action/gif/not.gif"/></p>
 <p align="center">:arrow_down:</p>   
 <p align="center"><img src ="img/graph-action/img/not-query.png"/></p>
 
