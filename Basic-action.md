@@ -14,9 +14,9 @@ The following list details the basic actions available in the graph to create a 
 To select a value, click on a node and select the desired value.
 
 <p align="center"><img src ="img/graph-action/img/basic-query.png"/></p>
-<p align="center">:arrow_down:</p>              
+<p align="center">:point_down:</p>              
 <p align="center"><img src ="img/graph-action/gif/select-value.gif"/></p>
-<p align="center">:arrow_down:</p>
+<p align="center">:point_down:</p>
 <p align="center"><img src ="img/graph-action/img/value-selected-query.png" /></p>
 
 
@@ -25,9 +25,9 @@ To select a value, click on a node and select the desired value.
 To remove a selection **RIGHT CLICK** on the node containing the desired value. If the node contains multiple value the last one will be removed first.
 
 <p align="center"><img src ="img/graph-action/img/value-selected-query.png" /></p>
-<p align="center">:arrow_down:</p>
+<p align="center">:point_down:</p>
 <p align="center"><img src ="img/graph-action/gif/remove-selection.gif" /></p>
-<p align="center">:arrow_down:</p>
+<p align="center">:point_down:</p>
 <p align="center"><img src ="img/graph-action/img/basic-query.png" /></p>
 
 
