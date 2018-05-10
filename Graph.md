@@ -8,7 +8,7 @@ Many options are also available in the [toolbar](Toolbar).
   <img src ="img/graph/graph.png" />
 </p>
 
-The graph is internally translated into a [Cypher query](Cypher-viewer).
+The graph is internally translated into a [Cypher query](Query#cypher-viewer).
 
 <p align="center">
   <img src ="img/graph/cypher.png" />
