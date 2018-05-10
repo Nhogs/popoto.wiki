@@ -45,7 +45,13 @@ To delete a relation click on the link corresponding to the relation. If the nod
 
 To perform a AND between values, add several relations and choose the value for each relation added.
 
+<p align="center"><img src ="img/graph-action/img/basic-query.png"/></p>
+<p align="center">:arrow_down:</p>   
 <p align="center"><img src ="img/graph-action/gif/and.gif"/></p>
+<p align="center">:arrow_down:</p>   
+<p align="center"><img src ="img/graph-action/img/and-graph.png"/></p>
+<p align="center">:arrow_down:</p>   
+<p align="center"><img src ="img/graph-action/img/and-query.png"/></p>
 
 ## Or
 
