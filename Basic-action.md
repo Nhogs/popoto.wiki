@@ -13,12 +13,11 @@ The following list details the basic actions available in the graph to create a 
 
 To select a value, click on a node and select the desired value.
 
-<img src ="img/graph-action/gif/select-value.gif" />
-
-
-<img src ="img/graph-action/img/basic-query.png" />
+<p align="center"><img src ="img/graph-action/img/basic-query.png"/></p>
 <p align="center">↓</p>              
-<img src ="img/graph-action/img/value-selected-query.png" />
+<p align="center"><img src ="img/graph-action/gif/select-value.gif"/></p>
+<p align="center">↓</p>
+<p align="center"><img src ="img/graph-action/img/value-selected-query.png" /></p>
 
 
 ## Remove selection
