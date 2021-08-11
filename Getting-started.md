@@ -66,38 +66,31 @@ For source version:
 
 <!-- Required scripts -->
 
-<script src="https://unpkg.com/jquery" charset="utf-8"></script>
-<script src="https://unpkg.com/d3" charset="utf-8"></script>
+<script src="https://unpkg.com/d3@5.15.0" charset="utf-8"></script>
+<script src="https://unpkg.com/neo4j-driver-lite" charset="utf-8"></script>
 <script src="dist/popoto.min.js" charset="utf-8"></script>
 ```
 
-## Define the credentials to access the database
+## Define the [Neo4j driver](https://neo4j.com/developer/javascript/) to connect to the database
 ```js
     /**
-     * URL used to access Neo4j REST API to execute queries.
-     * Update this parameter to your running server instance.
+     * Create the neo4j driver to use in Popoto query runner
      *
-     * For more information on Neo4J REST API the documentation is available
-     * here: http://neo4j.com/docs/stable/rest-api-cypher.html
+     * See Neo4j driver documentation here:
+     * https://neo4j.com/docs/javascript-manual/current/get-started/
+     * https://neo4j.com/docs/api/javascript-driver/4.3/
      */
-    popoto.rest.CYPHER_URL = "http://localhost:7474/db/data/transaction/commit";
+    var driver = neo4j.driver(
+        "neo4j://dff437fa.databases.neo4j.io", // Unencrypted
+        //"neo4j+s://dff437fa.databases.neo4j.io", //Encrypted with Full Certificate
+        neo4j.auth.basic("popoto", "popotopassword"),
+        //{disableLosslessIntegers: true} // Enabling native numbers
+    );
 
     /**
-     * Add this authorization property if your Neo4j server uses basic HTTP authentication.
-     * The value of this property must be "Basic <payload>", where "payload" is a base64
-     * encoded string of "username:password".
-     *
-     * "btoa" is a JavaScript function that can be used to encode the user and password
-     * value in base64 but it is recommended to directly use the Base64 value.
-     *
-     *  For example Base64 encoded value of "neo4j:password" is "bmVvNGo6cGFzc3dvcmQ="
-     *
-     ***********************************************************************************
-     *  /!\ It is not a safe way to keep these credentials in the page as anyone can 
-     * have access to this code in your web page.
-     ***********************************************************************************
+     * Set the driver to Popoto's query runner
      */
-     popoto.rest.AUTHORIZATION = "Basic " + btoa("neo4j:password");
+    popoto.runner.DRIVER = driver
 ```
 
 ## Define node providers configuration for every Neo4j database labels to display
@@ -171,4 +164,14 @@ For source version:
      * The function requires the label to use as root element in the graph.
      */
     popoto.start("Person");
+```
+
+## It is possible to check server conectivity using Neo4j driver before starting popoto
+
+```js
+    driver.verifyConnectivity().then(function () {
+        popoto.start("Person");
+    }).catch(function (error) {
+        // Handle error...
+    })
 ```
